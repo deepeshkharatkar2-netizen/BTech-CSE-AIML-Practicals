@@ -1,2 +1,2 @@
-# BTech-CSE-AIML-Practicals
+Data structure 
 My BTech college practical programs
