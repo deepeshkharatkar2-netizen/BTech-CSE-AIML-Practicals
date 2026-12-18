@@ -1,3 +1,4 @@
+
 #include <iostream>
 #include <stdlib.h>
  using namespace std;
@@ -14,14 +15,14 @@
      newnode->right=NULL;
      return newnode;
  }
- struct node*insert(struct node*root,int val){
+ struct node*insertBST(struct node*root,int val){
      if(root==NULL)
      return createnode(val);
      
      if(val<root->data)
-     root->left=insert(root->left,val);
+     root->left=insertBST(root->left,val);
      else
-     root->right=insert(root->right,val);
+     root->right=insertBST(root->right,val);
      return root;
  }
 void display(struct node*root){
@@ -39,7 +40,7 @@ int main(){
     cout<<"insert values";
     for(int i=0;i<n;i++){
         cin>>val;
-        root=insert(root,val);
+        root=insertBST(root,val);
     }
     cout<<"BST(inorder)";
     display(root);
